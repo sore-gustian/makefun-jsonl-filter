@@ -1,0 +1,1 @@
+Byte-scanner JSONL filter: no JSON.parse, non-object lines dropped at first byte, original bytes out
